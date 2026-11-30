@@ -1,87 +1,24 @@
-# 🎓 Student Management System
+Student Management System
 
-A modern and responsive Student Management System built to simplify student record management through an intuitive web interface.
+This was an area that I studied as part of my learning in Java and Spring Boot. This project aimed to provide knowledge regarding back-end development and also demonstrate how to integrate a Java application with a database.
+I learnt how to produce REST APIs along with fundamental CRUD functionality. During my studies I then looked further into database integration, JPA, entity associations and validation. I also learnt about exception management.
+Project Details
+I learnt how to utilise Spring Boot to develop REST APIs. Using various HTTP request types (GET, POST, PUT and DELETE), I completed actions involving student information. Furthermore, I learnt how to transmit and accept data in JSON format.
+Having grasped fundamental knowledge I then progressed to database integration. I learnt how to integrate databases with Spring Boot. I added the @Entity annotation and learnt how to use this alongside JPA. I then produced a Spring Data JPA repository; which enabled me to manage my database without having to manually enter SQL code for each activity.
+I also learnt about derived queries, along with features to allow users to both page through and sort database information. This provided useful knowledge to further my understanding of how best to search and present information from a database.
+Student-Course Association
+I learnt how to produce a One-to-Many association between Students and Courses. This type of association means a student can be associated with several courses. I produced a new Course.java file and focused on integrating this with the Student entity, again via JPA.
+Validation and Exceptions
+I also learnt how to validate data entry by utilising the @Valid annotation. This allowed me to recognise how to avoid inaccurate and/or unsuitable information (for example students not entering a name or providing an email address of incorrect format) being placed within my database.
+In addition to validation, I learnt how to centrally manage exceptions within my app with the aid of the @ExceptionHandler annotation. This therefore enabled me to ascertain how to effectively provide appropriate error information should an issue arise within my application.
+APIs and Security
+I became familiar with testing REST APIs, and learnt how to issue various HTTP requests containing JSON data. Furthermore, I was introduced to Spring Boot automated testing and learnt how to analyse both API and status information.
+Subsequently, I investigated core Spring Security knowledge. I then added Basic Authentication functionality to my application to ensure that my REST APIs could be secured and only accessed by authorised users.
+Technologies
+Java, Spring Boot, Spring Web, Spring Data JPA, Hibernate, Spring Security, MySQL, Maven, JSON and cURL.
+Learning Outcomes
+Throughout this project I obtained fundamental knowledge regarding back-end application development. I learnt how APIs interact with databases and how data can be stored and accessed. I also recognised how various back-end functions can be integrated.
 
-## 🚀 Features
-
-- **Student Management:** Add, view, update, and delete student records.
-- **Search:** Quickly find students using relevant information.
-- **Filtering:** Filter student records based on available criteria.
-- **Pagination:** Navigate through student records efficiently.
-- **Form Validation:** Validate user inputs before submitting records.
-- **Data Persistence:** Store student information locally in the browser.
-- **Responsive Design:** Accessible across desktop, tablet, and mobile devices.
-
-## 🛠️ Tech Stack
-
-- React
-- JavaScript
-- Tailwind CSS
-- Vite
-- IndexedDB / Dexie.js
-- Lucide React
-
-## 📸 Application Preview
-
-<!-- Add your application screenshots here -->
-
-![Dashboard](screenshots/dashboard.png)
-
-## ⚙️ Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/GauranshNayal/student-management.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd student-management
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
-
-Open the application at:
-
-```text
-http://localhost:5173
-```
-
-## 📂 Project Highlights
-
-- Component-based architecture
-- Reusable UI components
-- Separation of data management and presentation logic
-- Client-side data persistence
-- Form validation and error handling
-
-## 🔮 Future Improvements
-
-- Backend API integration
-- User authentication and authorization
-- Role-based access control
-- Attendance management
-- Academic performance tracking
-- CSV import and export
-
-## 👨‍💻 Author
-
-**Gauransh Nayal**
+Gauransh Nayal
 
 GitHub: [GauranshNayal](https://github.com/GauranshNayal)
-
----
-
-⭐ If you find this project useful, consider giving it a star!
